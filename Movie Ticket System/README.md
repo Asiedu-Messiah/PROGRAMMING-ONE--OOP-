@@ -1,0 +1,1 @@
+Movie Ticket System** Fields: ticketId (final), movieName (final), showTime (final), seatNumber (final), price, isBooked. Methods: bookTicket(String customerName): If not booked, mark as booked. cancelBooking(): Mark as not booked. changePrice(double newPrice): Only if ticket is not booked.
